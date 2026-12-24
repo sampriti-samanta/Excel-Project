@@ -23,9 +23,6 @@ The project uses Excel features such as PivotTables, PivotCharts, charts, and sl
 
 The main dataset contains **31,047 records and 21 columns**.
 
-## Dataset Used
-- <a herf- "https://github.com/sampriti-samanta/Excel-Project/blob/main/Vrinda%20Store%20Data%20Analysis%20(1).xlsx">Dataset View</a>
-
 Important columns include:
 
 | Column | Description |
@@ -90,9 +87,14 @@ Some important findings from the analysis:
 - Delivered orders accounted for 28,641 records.
 - Amazon was the largest order channel by order count among the analyzed channels.
 
-## 📈 Dashboard & Visualizations
+## 📂 Project Files
 
-Dashboard <a herf- "(https://github.com/sampriti-samanta/Excel-Project/blob/main/Screenshot%202026-12-24%20092527.png)">Dashboard View</a>
+- 📥 [View / Download Excel Dataset](https://github.com/sampriti-samanta/Excel-Project/blob/main/Vrinda%20Store%20Data%20Analysis%20(1).xlsx)
+
+- 📊 [View Dashboard Screenshot](https://github.com/sampriti-samanta/Excel-Project/blob/main/Screenshot%202026-12-24%20092527.png)
+
+
+## 📈 Dashboard & Visualizations
 
 The project includes visualizations covering:
 
