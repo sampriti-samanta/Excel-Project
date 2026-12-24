@@ -92,6 +92,8 @@ Some important findings from the analysis:
 
 ## 📈 Dashboard & Visualizations
 
+Dashboard <a herf- "(https://github.com/sampriti-samanta/Excel-Project/blob/main/Screenshot%202026-12-24%20092527.png)">Dashboard View</a>
+
 The project includes visualizations covering:
 
 - Order Status Distribution
