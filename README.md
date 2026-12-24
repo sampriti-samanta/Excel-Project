@@ -23,6 +23,9 @@ The project uses Excel features such as PivotTables, PivotCharts, charts, and sl
 
 The main dataset contains **31,047 records and 21 columns**.
 
+## Dataset Used
+- <a herf- "https://github.com/sampriti-samanta/Excel-Project/blob/main/Vrinda%20Store%20Data%20Analysis%20(1).xlsx>Dataset View</a>
+
 Important columns include:
 
 | Column | Description |
@@ -112,8 +115,6 @@ Vrinda-Store-Data-Analysis/
 └── Dashboard/
     └── Dashboard.png
 ```
-
-*Add the Dashboard folder and screenshot when you upload your dashboard image.*
 
 ## 💡 Conclusion
 
