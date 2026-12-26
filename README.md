@@ -133,4 +133,4 @@ The project also demonstrates practical skills in Excel-based data analysis, rep
 **📌 Project Name:** Vrinda Store Annual Sales Analysis (2022)  
 **🛠️ Tool:** Microsoft Excel  
 **📊 Project Type:** Data Analysis & Dashboard Development  
-**👩‍💻 Created by:** Payel
+**👩‍💻 Created by:** Sampriti
